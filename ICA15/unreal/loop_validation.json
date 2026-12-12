@@ -1,0 +1,1716 @@
+{
+  "asset": "/Game/ICA15/Niagara/NS_ICA15_Fire.NS_ICA15_Fire",
+  "tested_frames": 244,
+  "empty_frames": [],
+  "overlap_frames": [],
+  "samples": [
+    {
+      "frame": 1,
+      "count": 1,
+      "subimages": [
+        0.0
+      ]
+    },
+    {
+      "frame": 2,
+      "count": 1,
+      "subimages": [
+        0.9999704360961914
+      ]
+    },
+    {
+      "frame": 3,
+      "count": 1,
+      "subimages": [
+        1.9999408721923828
+      ]
+    },
+    {
+      "frame": 4,
+      "count": 1,
+      "subimages": [
+        2.999911308288574
+      ]
+    },
+    {
+      "frame": 5,
+      "count": 1,
+      "subimages": [
+        3.9998817443847656
+      ]
+    },
+    {
+      "frame": 6,
+      "count": 1,
+      "subimages": [
+        4.999852180480957
+      ]
+    },
+    {
+      "frame": 7,
+      "count": 1,
+      "subimages": [
+        5.999822616577148
+      ]
+    },
+    {
+      "frame": 8,
+      "count": 1,
+      "subimages": [
+        6.999792575836182
+      ]
+    },
+    {
+      "frame": 9,
+      "count": 1,
+      "subimages": [
+        7.999763011932373
+      ]
+    },
+    {
+      "frame": 10,
+      "count": 1,
+      "subimages": [
+        8.999732971191406
+      ]
+    },
+    {
+      "frame": 11,
+      "count": 1,
+      "subimages": [
+        9.999703407287598
+      ]
+    },
+    {
+      "frame": 12,
+      "count": 1,
+      "subimages": [
+        10.999673843383789
+      ]
+    },
+    {
+      "frame": 13,
+      "count": 1,
+      "subimages": [
+        11.999642372131348
+      ]
+    },
+    {
+      "frame": 14,
+      "count": 1,
+      "subimages": [
+        12.999614715576172
+      ]
+    },
+    {
+      "frame": 15,
+      "count": 1,
+      "subimages": [
+        13.999585151672363
+      ]
+    },
+    {
+      "frame": 16,
+      "count": 1,
+      "subimages": [
+        14.999556541442871
+      ]
+    },
+    {
+      "frame": 17,
+      "count": 1,
+      "subimages": [
+        15.999526977539062
+      ]
+    },
+    {
+      "frame": 18,
+      "count": 1,
+      "subimages": [
+        16.999496459960938
+      ]
+    },
+    {
+      "frame": 19,
+      "count": 1,
+      "subimages": [
+        17.999469757080078
+      ]
+    },
+    {
+      "frame": 20,
+      "count": 1,
+      "subimages": [
+        18.999439239501953
+      ]
+    },
+    {
+      "frame": 21,
+      "count": 1,
+      "subimages": [
+        19.99941062927246
+      ]
+    },
+    {
+      "frame": 22,
+      "count": 1,
+      "subimages": [
+        20.99938201904297
+      ]
+    },
+    {
+      "frame": 23,
+      "count": 1,
+      "subimages": [
+        21.999351501464844
+      ]
+    },
+    {
+      "frame": 24,
+      "count": 1,
+      "subimages": [
+        22.99932289123535
+      ]
+    },
+    {
+      "frame": 25,
+      "count": 1,
+      "subimages": [
+        23.999292373657227
+      ]
+    },
+    {
+      "frame": 26,
+      "count": 1,
+      "subimages": [
+        24.99925994873047
+      ]
+    },
+    {
+      "frame": 27,
+      "count": 1,
+      "subimages": [
+        25.999231338500977
+      ]
+    },
+    {
+      "frame": 28,
+      "count": 1,
+      "subimages": [
+        26.999202728271484
+      ]
+    },
+    {
+      "frame": 29,
+      "count": 1,
+      "subimages": [
+        27.999170303344727
+      ]
+    },
+    {
+      "frame": 30,
+      "count": 1,
+      "subimages": [
+        28.9991397857666
+      ]
+    },
+    {
+      "frame": 31,
+      "count": 1,
+      "subimages": [
+        29.999107360839844
+      ]
+    },
+    {
+      "frame": 32,
+      "count": 1,
+      "subimages": [
+        30.99907875061035
+      ]
+    },
+    {
+      "frame": 33,
+      "count": 1,
+      "subimages": [
+        31.999048233032227
+      ]
+    },
+    {
+      "frame": 34,
+      "count": 1,
+      "subimages": [
+        32.99901580810547
+      ]
+    },
+    {
+      "frame": 35,
+      "count": 1,
+      "subimages": [
+        33.99898910522461
+      ]
+    },
+    {
+      "frame": 36,
+      "count": 1,
+      "subimages": [
+        34.99895477294922
+      ]
+    },
+    {
+      "frame": 37,
+      "count": 1,
+      "subimages": [
+        35.998924255371094
+      ]
+    },
+    {
+      "frame": 38,
+      "count": 1,
+      "subimages": [
+        36.998897552490234
+      ]
+    },
+    {
+      "frame": 39,
+      "count": 1,
+      "subimages": [
+        37.998863220214844
+      ]
+    },
+    {
+      "frame": 40,
+      "count": 1,
+      "subimages": [
+        38.998836517333984
+      ]
+    },
+    {
+      "frame": 41,
+      "count": 1,
+      "subimages": [
+        39.998802185058594
+      ]
+    },
+    {
+      "frame": 42,
+      "count": 1,
+      "subimages": [
+        40.99877166748047
+      ]
+    },
+    {
+      "frame": 43,
+      "count": 1,
+      "subimages": [
+        41.99874496459961
+      ]
+    },
+    {
+      "frame": 44,
+      "count": 1,
+      "subimages": [
+        42.998714447021484
+      ]
+    },
+    {
+      "frame": 45,
+      "count": 1,
+      "subimages": [
+        43.998680114746094
+      ]
+    },
+    {
+      "frame": 46,
+      "count": 1,
+      "subimages": [
+        44.99864959716797
+      ]
+    },
+    {
+      "frame": 47,
+      "count": 1,
+      "subimages": [
+        45.998619079589844
+      ]
+    },
+    {
+      "frame": 48,
+      "count": 1,
+      "subimages": [
+        46.998592376708984
+      ]
+    },
+    {
+      "frame": 49,
+      "count": 1,
+      "subimages": [
+        47.99856185913086
+      ]
+    },
+    {
+      "frame": 50,
+      "count": 1,
+      "subimages": [
+        48.99852752685547
+      ]
+    },
+    {
+      "frame": 51,
+      "count": 1,
+      "subimages": [
+        49.99850082397461
+      ]
+    },
+    {
+      "frame": 52,
+      "count": 1,
+      "subimages": [
+        50.99847412109375
+      ]
+    },
+    {
+      "frame": 53,
+      "count": 1,
+      "subimages": [
+        51.998443603515625
+      ]
+    },
+    {
+      "frame": 54,
+      "count": 1,
+      "subimages": [
+        52.998416900634766
+      ]
+    },
+    {
+      "frame": 55,
+      "count": 1,
+      "subimages": [
+        53.998390197753906
+      ]
+    },
+    {
+      "frame": 56,
+      "count": 1,
+      "subimages": [
+        54.99836349487305
+      ]
+    },
+    {
+      "frame": 57,
+      "count": 1,
+      "subimages": [
+        55.99833297729492
+      ]
+    },
+    {
+      "frame": 58,
+      "count": 1,
+      "subimages": [
+        56.99830627441406
+      ]
+    },
+    {
+      "frame": 59,
+      "count": 1,
+      "subimages": [
+        57.9982795715332
+      ]
+    },
+    {
+      "frame": 60,
+      "count": 1,
+      "subimages": [
+        58.99824905395508
+      ]
+    },
+    {
+      "frame": 61,
+      "count": 1,
+      "subimages": [
+        59.998226165771484
+      ]
+    },
+    {
+      "frame": 62,
+      "count": 1,
+      "subimages": [
+        60.99819564819336
+      ]
+    },
+    {
+      "frame": 63,
+      "count": 1,
+      "subimages": [
+        61.9981689453125
+      ]
+    },
+    {
+      "frame": 64,
+      "count": 1,
+      "subimages": [
+        62.99814224243164
+      ]
+    },
+    {
+      "frame": 65,
+      "count": 1,
+      "subimages": [
+        63.998111724853516
+      ]
+    },
+    {
+      "frame": 66,
+      "count": 1,
+      "subimages": [
+        64.99808502197266
+      ]
+    },
+    {
+      "frame": 67,
+      "count": 1,
+      "subimages": [
+        65.99806213378906
+      ]
+    },
+    {
+      "frame": 68,
+      "count": 1,
+      "subimages": [
+        66.99803161621094
+      ]
+    },
+    {
+      "frame": 69,
+      "count": 1,
+      "subimages": [
+        67.99800109863281
+      ]
+    },
+    {
+      "frame": 70,
+      "count": 1,
+      "subimages": [
+        68.99797821044922
+      ]
+    },
+    {
+      "frame": 71,
+      "count": 1,
+      "subimages": [
+        69.9979476928711
+      ]
+    },
+    {
+      "frame": 72,
+      "count": 1,
+      "subimages": [
+        70.99791717529297
+      ]
+    },
+    {
+      "frame": 73,
+      "count": 1,
+      "subimages": [
+        71.99789428710938
+      ]
+    },
+    {
+      "frame": 74,
+      "count": 1,
+      "subimages": [
+        72.99786376953125
+      ]
+    },
+    {
+      "frame": 75,
+      "count": 1,
+      "subimages": [
+        73.99783325195312
+      ]
+    },
+    {
+      "frame": 76,
+      "count": 1,
+      "subimages": [
+        74.99781036376953
+      ]
+    },
+    {
+      "frame": 77,
+      "count": 1,
+      "subimages": [
+        75.9977798461914
+      ]
+    },
+    {
+      "frame": 78,
+      "count": 1,
+      "subimages": [
+        76.99774932861328
+      ]
+    },
+    {
+      "frame": 79,
+      "count": 1,
+      "subimages": [
+        77.99772644042969
+      ]
+    },
+    {
+      "frame": 80,
+      "count": 1,
+      "subimages": [
+        78.99769592285156
+      ]
+    },
+    {
+      "frame": 81,
+      "count": 1,
+      "subimages": [
+        79.99766540527344
+      ]
+    },
+    {
+      "frame": 82,
+      "count": 1,
+      "subimages": [
+        0.0
+      ]
+    },
+    {
+      "frame": 83,
+      "count": 1,
+      "subimages": [
+        0.002443241188302636
+      ]
+    },
+    {
+      "frame": 84,
+      "count": 1,
+      "subimages": [
+        1.0024137496948242
+      ]
+    },
+    {
+      "frame": 85,
+      "count": 1,
+      "subimages": [
+        2.0023841857910156
+      ]
+    },
+    {
+      "frame": 86,
+      "count": 1,
+      "subimages": [
+        3.002354621887207
+      ]
+    },
+    {
+      "frame": 87,
+      "count": 1,
+      "subimages": [
+        4.002325057983398
+      ]
+    },
+    {
+      "frame": 88,
+      "count": 1,
+      "subimages": [
+        5.00229549407959
+      ]
+    },
+    {
+      "frame": 89,
+      "count": 1,
+      "subimages": [
+        6.002265453338623
+      ]
+    },
+    {
+      "frame": 90,
+      "count": 1,
+      "subimages": [
+        7.0022358894348145
+      ]
+    },
+    {
+      "frame": 91,
+      "count": 1,
+      "subimages": [
+        8.002205848693848
+      ]
+    },
+    {
+      "frame": 92,
+      "count": 1,
+      "subimages": [
+        9.002176284790039
+      ]
+    },
+    {
+      "frame": 93,
+      "count": 1,
+      "subimages": [
+        10.002145767211914
+      ]
+    },
+    {
+      "frame": 94,
+      "count": 1,
+      "subimages": [
+        11.002116203308105
+      ]
+    },
+    {
+      "frame": 95,
+      "count": 1,
+      "subimages": [
+        12.002086639404297
+      ]
+    },
+    {
+      "frame": 96,
+      "count": 1,
+      "subimages": [
+        13.002057075500488
+      ]
+    },
+    {
+      "frame": 97,
+      "count": 1,
+      "subimages": [
+        14.00202751159668
+      ]
+    },
+    {
+      "frame": 98,
+      "count": 1,
+      "subimages": [
+        15.001999855041504
+      ]
+    },
+    {
+      "frame": 99,
+      "count": 1,
+      "subimages": [
+        16.001970291137695
+      ]
+    },
+    {
+      "frame": 100,
+      "count": 1,
+      "subimages": [
+        17.001941680908203
+      ]
+    },
+    {
+      "frame": 101,
+      "count": 1,
+      "subimages": [
+        18.001911163330078
+      ]
+    },
+    {
+      "frame": 102,
+      "count": 1,
+      "subimages": [
+        19.001882553100586
+      ]
+    },
+    {
+      "frame": 103,
+      "count": 1,
+      "subimages": [
+        20.001853942871094
+      ]
+    },
+    {
+      "frame": 104,
+      "count": 1,
+      "subimages": [
+        21.0018253326416
+      ]
+    },
+    {
+      "frame": 105,
+      "count": 1,
+      "subimages": [
+        22.001794815063477
+      ]
+    },
+    {
+      "frame": 106,
+      "count": 1,
+      "subimages": [
+        23.001766204833984
+      ]
+    },
+    {
+      "frame": 107,
+      "count": 1,
+      "subimages": [
+        24.00173568725586
+      ]
+    },
+    {
+      "frame": 108,
+      "count": 1,
+      "subimages": [
+        25.001707077026367
+      ]
+    },
+    {
+      "frame": 109,
+      "count": 1,
+      "subimages": [
+        26.00167465209961
+      ]
+    },
+    {
+      "frame": 110,
+      "count": 1,
+      "subimages": [
+        27.001644134521484
+      ]
+    },
+    {
+      "frame": 111,
+      "count": 1,
+      "subimages": [
+        28.00161361694336
+      ]
+    },
+    {
+      "frame": 112,
+      "count": 1,
+      "subimages": [
+        29.001583099365234
+      ]
+    },
+    {
+      "frame": 113,
+      "count": 1,
+      "subimages": [
+        30.001554489135742
+      ]
+    },
+    {
+      "frame": 114,
+      "count": 1,
+      "subimages": [
+        31.001522064208984
+      ]
+    },
+    {
+      "frame": 115,
+      "count": 1,
+      "subimages": [
+        32.00149154663086
+      ]
+    },
+    {
+      "frame": 116,
+      "count": 1,
+      "subimages": [
+        33.001461029052734
+      ]
+    },
+    {
+      "frame": 117,
+      "count": 1,
+      "subimages": [
+        34.00143051147461
+      ]
+    },
+    {
+      "frame": 118,
+      "count": 1,
+      "subimages": [
+        35.001399993896484
+      ]
+    },
+    {
+      "frame": 119,
+      "count": 1,
+      "subimages": [
+        36.00136947631836
+      ]
+    },
+    {
+      "frame": 120,
+      "count": 1,
+      "subimages": [
+        37.001338958740234
+      ]
+    },
+    {
+      "frame": 121,
+      "count": 1,
+      "subimages": [
+        38.00130844116211
+      ]
+    },
+    {
+      "frame": 122,
+      "count": 1,
+      "subimages": [
+        39.001277923583984
+      ]
+    },
+    {
+      "frame": 123,
+      "count": 1,
+      "subimages": [
+        40.00124740600586
+      ]
+    },
+    {
+      "frame": 124,
+      "count": 1,
+      "subimages": [
+        41.001216888427734
+      ]
+    },
+    {
+      "frame": 125,
+      "count": 1,
+      "subimages": [
+        42.00118637084961
+      ]
+    },
+    {
+      "frame": 126,
+      "count": 1,
+      "subimages": [
+        43.001155853271484
+      ]
+    },
+    {
+      "frame": 127,
+      "count": 1,
+      "subimages": [
+        44.001121520996094
+      ]
+    },
+    {
+      "frame": 128,
+      "count": 1,
+      "subimages": [
+        45.001094818115234
+      ]
+    },
+    {
+      "frame": 129,
+      "count": 1,
+      "subimages": [
+        46.00106430053711
+      ]
+    },
+    {
+      "frame": 130,
+      "count": 1,
+      "subimages": [
+        47.001033782958984
+      ]
+    },
+    {
+      "frame": 131,
+      "count": 1,
+      "subimages": [
+        48.00100326538086
+      ]
+    },
+    {
+      "frame": 132,
+      "count": 1,
+      "subimages": [
+        49.000980377197266
+      ]
+    },
+    {
+      "frame": 133,
+      "count": 1,
+      "subimages": [
+        50.00094985961914
+      ]
+    },
+    {
+      "frame": 134,
+      "count": 1,
+      "subimages": [
+        51.000919342041016
+      ]
+    },
+    {
+      "frame": 135,
+      "count": 1,
+      "subimages": [
+        52.00089645385742
+      ]
+    },
+    {
+      "frame": 136,
+      "count": 1,
+      "subimages": [
+        53.0008659362793
+      ]
+    },
+    {
+      "frame": 137,
+      "count": 1,
+      "subimages": [
+        54.00083541870117
+      ]
+    },
+    {
+      "frame": 138,
+      "count": 1,
+      "subimages": [
+        55.00081253051758
+      ]
+    },
+    {
+      "frame": 139,
+      "count": 1,
+      "subimages": [
+        56.00078201293945
+      ]
+    },
+    {
+      "frame": 140,
+      "count": 1,
+      "subimages": [
+        57.00075912475586
+      ]
+    },
+    {
+      "frame": 141,
+      "count": 1,
+      "subimages": [
+        58.000728607177734
+      ]
+    },
+    {
+      "frame": 142,
+      "count": 1,
+      "subimages": [
+        59.00069808959961
+      ]
+    },
+    {
+      "frame": 143,
+      "count": 1,
+      "subimages": [
+        60.000675201416016
+      ]
+    },
+    {
+      "frame": 144,
+      "count": 1,
+      "subimages": [
+        61.00064468383789
+      ]
+    },
+    {
+      "frame": 145,
+      "count": 1,
+      "subimages": [
+        62.00061798095703
+      ]
+    },
+    {
+      "frame": 146,
+      "count": 1,
+      "subimages": [
+        63.00059127807617
+      ]
+    },
+    {
+      "frame": 147,
+      "count": 1,
+      "subimages": [
+        64.00055694580078
+      ]
+    },
+    {
+      "frame": 148,
+      "count": 1,
+      "subimages": [
+        65.00053405761719
+      ]
+    },
+    {
+      "frame": 149,
+      "count": 1,
+      "subimages": [
+        66.00050354003906
+      ]
+    },
+    {
+      "frame": 150,
+      "count": 1,
+      "subimages": [
+        67.00048065185547
+      ]
+    },
+    {
+      "frame": 151,
+      "count": 1,
+      "subimages": [
+        68.00045013427734
+      ]
+    },
+    {
+      "frame": 152,
+      "count": 1,
+      "subimages": [
+        69.00041961669922
+      ]
+    },
+    {
+      "frame": 153,
+      "count": 1,
+      "subimages": [
+        70.00039672851562
+      ]
+    },
+    {
+      "frame": 154,
+      "count": 1,
+      "subimages": [
+        71.0003662109375
+      ]
+    },
+    {
+      "frame": 155,
+      "count": 1,
+      "subimages": [
+        72.00033569335938
+      ]
+    },
+    {
+      "frame": 156,
+      "count": 1,
+      "subimages": [
+        73.00031280517578
+      ]
+    },
+    {
+      "frame": 157,
+      "count": 1,
+      "subimages": [
+        74.00028228759766
+      ]
+    },
+    {
+      "frame": 158,
+      "count": 1,
+      "subimages": [
+        75.00025939941406
+      ]
+    },
+    {
+      "frame": 159,
+      "count": 1,
+      "subimages": [
+        76.00022888183594
+      ]
+    },
+    {
+      "frame": 160,
+      "count": 1,
+      "subimages": [
+        77.00019836425781
+      ]
+    },
+    {
+      "frame": 161,
+      "count": 1,
+      "subimages": [
+        78.00017547607422
+      ]
+    },
+    {
+      "frame": 162,
+      "count": 1,
+      "subimages": [
+        79.0001449584961
+      ]
+    },
+    {
+      "frame": 163,
+      "count": 1,
+      "subimages": [
+        0.0
+      ]
+    },
+    {
+      "frame": 164,
+      "count": 1,
+      "subimages": [
+        0.0024890161585062742
+      ]
+    },
+    {
+      "frame": 165,
+      "count": 1,
+      "subimages": [
+        1.0024595260620117
+      ]
+    },
+    {
+      "frame": 166,
+      "count": 1,
+      "subimages": [
+        2.002429962158203
+      ]
+    },
+    {
+      "frame": 167,
+      "count": 1,
+      "subimages": [
+        3.0024001598358154
+      ]
+    },
+    {
+      "frame": 168,
+      "count": 1,
+      "subimages": [
+        4.002370834350586
+      ]
+    },
+    {
+      "frame": 169,
+      "count": 1,
+      "subimages": [
+        5.002341270446777
+      ]
+    },
+    {
+      "frame": 170,
+      "count": 1,
+      "subimages": [
+        6.0023112297058105
+      ]
+    },
+    {
+      "frame": 171,
+      "count": 1,
+      "subimages": [
+        7.002281665802002
+      ]
+    },
+    {
+      "frame": 172,
+      "count": 1,
+      "subimages": [
+        8.002251625061035
+      ]
+    },
+    {
+      "frame": 173,
+      "count": 1,
+      "subimages": [
+        9.002222061157227
+      ]
+    },
+    {
+      "frame": 174,
+      "count": 1,
+      "subimages": [
+        10.002191543579102
+      ]
+    },
+    {
+      "frame": 175,
+      "count": 1,
+      "subimages": [
+        11.002161979675293
+      ]
+    },
+    {
+      "frame": 176,
+      "count": 1,
+      "subimages": [
+        12.002132415771484
+      ]
+    },
+    {
+      "frame": 177,
+      "count": 1,
+      "subimages": [
+        13.002102851867676
+      ]
+    },
+    {
+      "frame": 178,
+      "count": 1,
+      "subimages": [
+        14.002073287963867
+      ]
+    },
+    {
+      "frame": 179,
+      "count": 1,
+      "subimages": [
+        15.002045631408691
+      ]
+    },
+    {
+      "frame": 180,
+      "count": 1,
+      "subimages": [
+        16.002016067504883
+      ]
+    },
+    {
+      "frame": 181,
+      "count": 1,
+      "subimages": [
+        17.001985549926758
+      ]
+    },
+    {
+      "frame": 182,
+      "count": 1,
+      "subimages": [
+        18.001956939697266
+      ]
+    },
+    {
+      "frame": 183,
+      "count": 1,
+      "subimages": [
+        19.001928329467773
+      ]
+    },
+    {
+      "frame": 184,
+      "count": 1,
+      "subimages": [
+        20.00189971923828
+      ]
+    },
+    {
+      "frame": 185,
+      "count": 1,
+      "subimages": [
+        21.00187110900879
+      ]
+    },
+    {
+      "frame": 186,
+      "count": 1,
+      "subimages": [
+        22.001840591430664
+      ]
+    },
+    {
+      "frame": 187,
+      "count": 1,
+      "subimages": [
+        23.001811981201172
+      ]
+    },
+    {
+      "frame": 188,
+      "count": 1,
+      "subimages": [
+        24.001781463623047
+      ]
+    },
+    {
+      "frame": 189,
+      "count": 1,
+      "subimages": [
+        25.001752853393555
+      ]
+    },
+    {
+      "frame": 190,
+      "count": 1,
+      "subimages": [
+        26.001720428466797
+      ]
+    },
+    {
+      "frame": 191,
+      "count": 1,
+      "subimages": [
+        27.001689910888672
+      ]
+    },
+    {
+      "frame": 192,
+      "count": 1,
+      "subimages": [
+        28.001659393310547
+      ]
+    },
+    {
+      "frame": 193,
+      "count": 1,
+      "subimages": [
+        29.001628875732422
+      ]
+    },
+    {
+      "frame": 194,
+      "count": 1,
+      "subimages": [
+        30.001596450805664
+      ]
+    },
+    {
+      "frame": 195,
+      "count": 1,
+      "subimages": [
+        31.001567840576172
+      ]
+    },
+    {
+      "frame": 196,
+      "count": 1,
+      "subimages": [
+        32.00153732299805
+      ]
+    },
+    {
+      "frame": 197,
+      "count": 1,
+      "subimages": [
+        33.00150680541992
+      ]
+    },
+    {
+      "frame": 198,
+      "count": 1,
+      "subimages": [
+        34.0014762878418
+      ]
+    },
+    {
+      "frame": 199,
+      "count": 1,
+      "subimages": [
+        35.00144577026367
+      ]
+    },
+    {
+      "frame": 200,
+      "count": 1,
+      "subimages": [
+        36.00141525268555
+      ]
+    },
+    {
+      "frame": 201,
+      "count": 1,
+      "subimages": [
+        37.00138473510742
+      ]
+    },
+    {
+      "frame": 202,
+      "count": 1,
+      "subimages": [
+        38.0013542175293
+      ]
+    },
+    {
+      "frame": 203,
+      "count": 1,
+      "subimages": [
+        39.00132369995117
+      ]
+    },
+    {
+      "frame": 204,
+      "count": 1,
+      "subimages": [
+        40.00129318237305
+      ]
+    },
+    {
+      "frame": 205,
+      "count": 1,
+      "subimages": [
+        41.001258850097656
+      ]
+    },
+    {
+      "frame": 206,
+      "count": 1,
+      "subimages": [
+        42.00122833251953
+      ]
+    },
+    {
+      "frame": 207,
+      "count": 1,
+      "subimages": [
+        43.00120162963867
+      ]
+    },
+    {
+      "frame": 208,
+      "count": 1,
+      "subimages": [
+        44.00117111206055
+      ]
+    },
+    {
+      "frame": 209,
+      "count": 1,
+      "subimages": [
+        45.00114059448242
+      ]
+    },
+    {
+      "frame": 210,
+      "count": 1,
+      "subimages": [
+        46.00110626220703
+      ]
+    },
+    {
+      "frame": 211,
+      "count": 1,
+      "subimages": [
+        47.001075744628906
+      ]
+    },
+    {
+      "frame": 212,
+      "count": 1,
+      "subimages": [
+        48.00105285644531
+      ]
+    },
+    {
+      "frame": 213,
+      "count": 1,
+      "subimages": [
+        49.00102233886719
+      ]
+    },
+    {
+      "frame": 214,
+      "count": 1,
+      "subimages": [
+        50.00099182128906
+      ]
+    },
+    {
+      "frame": 215,
+      "count": 1,
+      "subimages": [
+        51.00096893310547
+      ]
+    },
+    {
+      "frame": 216,
+      "count": 1,
+      "subimages": [
+        52.000938415527344
+      ]
+    },
+    {
+      "frame": 217,
+      "count": 1,
+      "subimages": [
+        53.00091552734375
+      ]
+    },
+    {
+      "frame": 218,
+      "count": 1,
+      "subimages": [
+        54.000885009765625
+      ]
+    },
+    {
+      "frame": 219,
+      "count": 1,
+      "subimages": [
+        55.0008544921875
+      ]
+    },
+    {
+      "frame": 220,
+      "count": 1,
+      "subimages": [
+        56.000831604003906
+      ]
+    },
+    {
+      "frame": 221,
+      "count": 1,
+      "subimages": [
+        57.00080108642578
+      ]
+    },
+    {
+      "frame": 222,
+      "count": 1,
+      "subimages": [
+        58.00077819824219
+      ]
+    },
+    {
+      "frame": 223,
+      "count": 1,
+      "subimages": [
+        59.00074768066406
+      ]
+    },
+    {
+      "frame": 224,
+      "count": 1,
+      "subimages": [
+        60.00071716308594
+      ]
+    },
+    {
+      "frame": 225,
+      "count": 1,
+      "subimages": [
+        61.000694274902344
+      ]
+    },
+    {
+      "frame": 226,
+      "count": 1,
+      "subimages": [
+        62.00066375732422
+      ]
+    },
+    {
+      "frame": 227,
+      "count": 1,
+      "subimages": [
+        63.000633239746094
+      ]
+    },
+    {
+      "frame": 228,
+      "count": 1,
+      "subimages": [
+        64.0006103515625
+      ]
+    },
+    {
+      "frame": 229,
+      "count": 1,
+      "subimages": [
+        65.00057983398438
+      ]
+    },
+    {
+      "frame": 230,
+      "count": 1,
+      "subimages": [
+        66.00055694580078
+      ]
+    },
+    {
+      "frame": 231,
+      "count": 1,
+      "subimages": [
+        67.00052642822266
+      ]
+    },
+    {
+      "frame": 232,
+      "count": 1,
+      "subimages": [
+        68.00049591064453
+      ]
+    },
+    {
+      "frame": 233,
+      "count": 1,
+      "subimages": [
+        69.00047302246094
+      ]
+    },
+    {
+      "frame": 234,
+      "count": 1,
+      "subimages": [
+        70.00044250488281
+      ]
+    },
+    {
+      "frame": 235,
+      "count": 1,
+      "subimages": [
+        71.00041961669922
+      ]
+    },
+    {
+      "frame": 236,
+      "count": 1,
+      "subimages": [
+        72.0003890991211
+      ]
+    },
+    {
+      "frame": 237,
+      "count": 1,
+      "subimages": [
+        73.00035858154297
+      ]
+    },
+    {
+      "frame": 238,
+      "count": 1,
+      "subimages": [
+        74.00033569335938
+      ]
+    },
+    {
+      "frame": 239,
+      "count": 1,
+      "subimages": [
+        75.00030517578125
+      ]
+    },
+    {
+      "frame": 240,
+      "count": 1,
+      "subimages": [
+        76.00027465820312
+      ]
+    },
+    {
+      "frame": 241,
+      "count": 1,
+      "subimages": [
+        77.00025177001953
+      ]
+    },
+    {
+      "frame": 242,
+      "count": 1,
+      "subimages": [
+        78.0002212524414
+      ]
+    },
+    {
+      "frame": 243,
+      "count": 1,
+      "subimages": [
+        79.00019073486328
+      ]
+    },
+    {
+      "frame": 244,
+      "count": 1,
+      "subimages": [
+        0.0
+      ]
+    }
+  ]
+}

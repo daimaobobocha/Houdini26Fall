@@ -1,0 +1,12 @@
+{
+  "map": "/Game/ICA15/ICA15_Demo",
+  "reopened": true,
+  "actors": 14,
+  "niagara": "/Game/ICA15/Niagara/NS_ICA15_Fire.NS_ICA15_Fire",
+  "plane": "/Game/ICA15/Materials/MI_ICA15_Plane.MI_ICA15_Plane",
+  "texture": "/Game/ICA15/Textures/T_ICA15_FC.T_ICA15_FC",
+  "frames": 81,
+  "fps": 24,
+  "period_seconds": 3.375,
+  "camera_auto_player0": "<AutoReceiveInput.PLAYER0: 1>"
+}

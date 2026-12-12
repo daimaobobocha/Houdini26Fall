@@ -1,0 +1,14 @@
+{
+  "stage": "complete",
+  "created": [
+    "/Game/ICA15/Materials/MI_ICA15_Niagara",
+    "/Game/ICA15/Niagara/NS_ICA15_Fire",
+    "/Game/ICA15/Materials/M_ICA15_Floor",
+    "/Game/ICA15/Materials/M_ICA15_Platform"
+  ],
+  "map": "/Game/ICA15/ICA15_Demo",
+  "niagara": "/Game/ICA15/Niagara/NS_ICA15_Fire.NS_ICA15_Fire",
+  "plane_material": "/Game/ICA15/Materials/M_ICA15_Plane.M_ICA15_Plane",
+  "frames": 81,
+  "fps": 24
+}

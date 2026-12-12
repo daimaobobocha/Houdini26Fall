@@ -1,0 +1,21 @@
+import hou,os,json
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))).replace('\\','/')
+hou.hipFile.load(ROOT+'/ICA15.hipnc',suppress_save_prompt=True,ignore_load_warnings=True)
+# Keep a project-local correction for the installed Labs deprecation callback.
+os.makedirs(ROOT+'/otls',exist_ok=True)
+typ=hou.nodeType(hou.cop2NodeTypeCategory(),'labs::demosaic::1.0')
+typ.definition().copyToHDAFile(ROOT+'/otls/ICA15_compat.hda')
+definition=hou.hda.definitionsInFile(ROOT+'/otls/ICA15_compat.hda')[0]
+definition.sections()['OnLoaded'].setContents("node = kwargs['node']\nnode.setComment('To be removed in Houdini 24.0.')\nnode.setGenericFlag(hou.nodeFlag.DisplayComment, True)\n")
+hou.hda.installFile('$HIP/otls/ICA15_compat.hda')
+definition.setIsPreferred(True)
+hou.setFrame(120)
+hou.playbar.setFrameRange(1,171)
+hou.playbar.setPlaybackRange(90,170)
+geo=hou.node('/obj/geo1')
+bake=geo.node('pyrobakevolume1')
+bake.setDisplayFlag(True);bake.setRenderFlag(True)
+bake.setSelected(True,clear_all_selected=True)
+hou.node('/out/flipbook_textures1').parm('renderer_d').set(0)
+hou.hipFile.save()
+print('FINAL_SCENE_SAVED',flush=True)

@@ -1,0 +1,21 @@
+import hou
+geo=hou.node('/obj/geo1')
+sv=hou.ui.paneTabOfType(hou.paneTabType.SceneViewer)
+sv.setPin(False)
+sv.setPwd(geo)
+sv.curViewport().setCamera(hou.node('/obj/cam1'))
+sv.curViewport().settings().setColorScheme(hou.viewportColorScheme.Dark)
+sv.curViewport().settings().setLighting(hou.viewportLighting.HighQualityWithShadows)
+sv.setUsingOCIO(True)
+hou.hscript('vieweroption -a 0 '+hou.ui.curDesktop().name()+'.'+sv.name()+'.world')
+ne=hou.ui.paneTabOfType(hou.paneTabType.NetworkEditor)
+ne.setPin(False)
+ne.setPwd(geo)
+geo.node('pyrobakevolume1').setCurrent(True,clear_all_selected=True)
+ne.homeToSelection()
+for tab in hou.ui.paneTabs():
+    if tab.type()==hou.paneTabType.Parm:
+        tab.setPin(False)
+        tab.setCurrentNode(geo.node('pyrobakevolume1'))
+hou.setFrame(120)
+hou.hipFile.save()

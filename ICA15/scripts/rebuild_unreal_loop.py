@@ -1,0 +1,47 @@
+import unreal as ue
+FX=ue.FXConverterUtilitiesLibrary
+sys=ue.AssetToolsHelpers.get_asset_tools().create_asset('NS_ICA15_Fire_Loop','/Game/ICA15/Niagara',ue.NiagaraSystem,ue.NiagaraSystemFactoryNew())
+ctx=FX.create_system_conversion_context(sys)
+em=ctx.add_empty_emitter('NewEmitter')
+em.set_local_space(True)
+E=ue.ScriptExecutionCategory
+def module(name,path,stage,version=None):
+    args=ue.CreateScriptContextArgs(FX.create_asset_data(path),version) if version else ue.CreateScriptContextArgs(FX.create_asset_data(path))
+    return em.find_or_add_module_script(name,args,stage)
+def param(mod,name,value):
+    if not mod.set_parameter(name,value):raise RuntimeError('Niagara parameter not found: '+name)
+state=module('EmitterState','/Niagara/Modules/Emitter/EmitterState.EmitterState',E.EMITTER_UPDATE,[1,0])
+param(state,'Life Cycle Mode',FX.create_script_input_enum('/Niagara/Enums/ENiagaraEmitterLifeCycleMode.ENiagaraEmitterLifeCycleMode','Self'))
+param(state,'Loop Behavior',FX.create_script_input_enum('/Niagara/Enums/ENiagara_EmitterStateOptions.ENiagara_EmitterStateOptions','Infinite'))
+param(state,'Loop Duration',FX.create_script_input_float(81/24))
+burst=module('SpawnBurst','/Niagara/Modules/Emitter/SpawnBurst_Instantaneous.SpawnBurst_Instantaneous',E.EMITTER_UPDATE)
+param(burst,'Spawn Count',FX.create_script_input_int(1))
+param(burst,'Spawn Time',FX.create_script_input_float(0))
+init=module('InitializeParticle','/Niagara/Modules/Spawn/Initialization/V2/InitializeParticle.InitializeParticle',E.PARTICLE_SPAWN)
+param(init,'Lifetime',FX.create_script_input_float(81/24+0.0001))
+em.set_parameter_directly('Particles.SpriteSize',FX.create_script_input_vec2(ue.Vector2D(680,680)),E.PARTICLE_SPAWN)
+module('ParticleState','/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState',E.PARTICLE_UPDATE,[1,1])
+# Sub-image selection follows particle lifetime; the renderer samples a true 9x9 atlas.
+multargs=ue.CreateScriptContextArgs(FX.create_asset_data('/Niagara/DynamicInputs/Multiply/Multiply_Float.Multiply_Float'))
+mult=FX.create_script_context(multargs)
+param(mult,'A',FX.create_script_input_linked_parameter('Particles.NormalizedAge',ue.NiagaraScriptInputType.FLOAT))
+param(mult,'B',FX.create_script_input_float(81))
+em.set_parameter_directly('Particles.SubImageIndex',FX.create_script_input_dynamic(mult,ue.NiagaraScriptInputType.FLOAT),E.PARTICLE_UPDATE)
+renderer=ue.NiagaraSpriteRendererProperties()
+renderer.set_editor_property('material',ue.load_asset('/Game/ICA15/Materials/MI_ICA15_Niagara'))
+renderer.set_editor_property('sub_image_size',ue.Vector2D(9,9))
+renderer.set_editor_property('sub_image_blend',True)
+renderer.set_editor_property('facing_mode',ue.NiagaraSpriteFacingMode.FACE_CAMERA)
+em.add_renderer('SpriteRenderer',renderer)
+ctx.finalize()
+ue.EditorAssetLibrary.save_loaded_asset(sys)
+named={a.get_actor_label():a for a in ue.get_editor_subsystem(ue.EditorActorSubsystem).get_all_level_actors()}
+nc=named['ICA15_Niagara'].get_component_by_class(ue.NiagaraComponent)
+nc.set_asset(sys);nc.reinitialize_system()
+M=ue.MaterialEditingLibrary
+textmat=ue.load_asset('/Game/ICA15/Materials/M_ICA15_Text')
+node=M.get_material_property_input_node(textmat,ue.MaterialProperty.MP_BASE_COLOR)
+assert M.connect_material_property(node,'',ue.MaterialProperty.MP_EMISSIVE_COLOR)
+M.recompile_material(textmat)
+ue.EditorAssetLibrary.save_loaded_asset(textmat)
+ue.get_editor_subsystem(ue.LevelEditorSubsystem).save_current_level()

@@ -1,0 +1,194 @@
+{
+  "scene": "D:/U of U/GitHub/Houdini26Fall/ICA15/ICA15.hipnc",
+  "frames": [
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170
+  ],
+  "errors": [],
+  "nodes": [
+    {
+      "name": "quad_sphere_generator1",
+      "type": "labs::quad_sphere_generator::1.1",
+      "inputs": []
+    },
+    {
+      "name": "mountain1",
+      "type": "mountain::2.0",
+      "inputs": [
+        "/obj/geo1/quad_sphere_generator1"
+      ]
+    },
+    {
+      "name": "trail1",
+      "type": "trail",
+      "inputs": [
+        "/obj/geo1/mountain1"
+      ]
+    },
+    {
+      "name": "pyrosource1",
+      "type": "pyrosource",
+      "inputs": [
+        "/obj/geo1/trail1"
+      ]
+    },
+    {
+      "name": "volumerasterizeattributes1",
+      "type": "volumerasterizeattributes",
+      "inputs": [
+        "/obj/geo1/pyrosource1"
+      ]
+    },
+    {
+      "name": "pyrosolver1",
+      "type": "pyrosolver",
+      "inputs": [
+        "/obj/geo1/volumerasterizeattributes1"
+      ]
+    },
+    {
+      "name": "filecache1",
+      "type": "filecache::2.0",
+      "inputs": [
+        "/obj/geo1/pyrosolver1"
+      ]
+    },
+    {
+      "name": "make_loop1",
+      "type": "labs::make_loop::2.1",
+      "inputs": [
+        "/obj/geo1/filecache1"
+      ]
+    },
+    {
+      "name": "filecache2",
+      "type": "filecache::2.0",
+      "inputs": [
+        "/obj/geo1/make_loop1"
+      ]
+    },
+    {
+      "name": "pyrobakevolume1",
+      "type": "pyrobakevolume",
+      "inputs": [
+        "/obj/geo1/filecache2"
+      ]
+    }
+  ],
+  "loop_mean_absolute_differences": {
+    "90_91": 0.01994975218315622,
+    "169_170": 0.018979503162094288,
+    "170_90": 0.029962367240678058
+  },
+  "export_settings": {
+    "frange1": 90,
+    "frange2": 170,
+    "frameresx": 512,
+    "frameresy": 512,
+    "gridsizex": 9,
+    "gridsizey": 9,
+    "camerapath": "/obj/cam1",
+    "bakevolpath1": "/obj/geo1/pyrobakevolume1"
+  },
+  "texture_files": [
+    {
+      "name": "ICA15_EC.exr",
+      "bytes": 6718371
+    },
+    {
+      "name": "ICA15_FC.exr",
+      "bytes": 11669594
+    },
+    {
+      "name": "ICA15_MDC1.exr",
+      "bytes": 3203321
+    },
+    {
+      "name": "ICA15_MDC2.exr",
+      "bytes": 3143294
+    },
+    {
+      "name": "ICA15_MVN.exr",
+      "bytes": 11072730
+    }
+  ]
+}
